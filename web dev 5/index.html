@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 5</title>
+</head>
+<body>
+    <form>
+        <h1 align="center">Student Registration Form</h1>
+        <hr>
+        Full Name: <input type="text" placeholder="Enter Your Full Name" required><br><br>
+        E-mail: <input type="email" placeholder="Enter Your email" required><br><br>
+        Password: <input type="password" placeholder="Enter Your Password" required minlength="8"><br><br>
+        Gender:
+        <input type="radio" name="Gender" value="Male">Male
+        <input type="radio" name="Gender" value="Female">Female
+        <input type="radio" name="Gender" value="Other">Other
+        <br><br>
+        Course: <select name="Course">
+            <option value="" disabled selected>-- Select a Course --</option>
+            <option value="BCA">BCA</option>
+            <option value="MCA">MCA</option>
+            <option value="B.Tech">B.Tech</option>
+            <option value="M.tech">M.Tech</option>
+        </select><br><br>
+        Contact No.: <input type="tel" placeholder="Enter Your Contact Number" required maxlength="10" minlength="10"><br><br>
+        Address: <br><textarea rows="5" cols="50" placeholder="Enter your Address"></textarea><br><br>
+        <button type="submit">Register</button>
+        <button type="reset">Clear</button>
+    </form>
+    <hr>
+    <p align="center">&copy; 2026 Student Registration Portal</p>
+</body>
+</html>
